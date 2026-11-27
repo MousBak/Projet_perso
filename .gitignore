@@ -1,0 +1,16 @@
+.DS_Store
+.idea/
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+target/
+build/
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+*.pem
+*.key

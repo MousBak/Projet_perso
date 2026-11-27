@@ -1,34 +1,12 @@
-# Projet personnel
+# Sauvegarde de projets personnels
 
-> Dépôt en préparation
+Cette branche conserve les fichiers de l’ébauche locale `jason`, sauvegardés le 27 novembre 2026.
 
-## Statut du dépôt
+## Contenu
 
-Ce dépôt est actuellement vide. Il peut être utilisé comme base pour un futur projet personnel, mais il ne contient pas encore de code exploitable.
+- `jason/pom.xml` : configuration initiale Maven, Java 11.
+- `jason/jason.Rproj` : paramètres du projet RStudio.
 
-## Pourquoi ce README existe
+Le dossier source ne contenait pas de code métier. Cette copie est une archive de configuration, pas une application finalisée.
 
-Même lorsqu'un dépôt ne contient pas encore de code, il est important de donner du contexte à un recruteur ou à un collaborateur technique. Ce README indique clairement que le projet est en préparation et évite de laisser un dépôt vide sans explication.
-
-## Objectifs possibles
-
-- Donner un contexte minimal au dépôt.
-- Préparer une future structure projet.
-- Éviter un dépôt sans explication visible.
-
-## Structure actuelle
-
-- Aucun fichier source versionné pour le moment.
-
-## Prochaines étapes recommandées
-
-- Ajouter le périmètre fonctionnel.
-- Ajouter le code source initial.
-- Archiver le dépôt si le projet est abandonné.
-
-## Auteur
-
-**Bakayoko Moussa**  
-Data Analyst / BI Analyst / Analytics Engineering Jr  
-Portfolio : https://mousbak.github.io/  
-GitHub : https://github.com/MousBak
+Les états d’IDE, historiques R, fichiers de session et données privées sont exclus. Les fichiers locaux du Mac n’ont pas été supprimés.
